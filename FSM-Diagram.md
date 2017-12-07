@@ -1,1 +1,1 @@
-A photo of the FSM diagram can be seen here -> https://imgur.com/a/1F3LM
+![](https://imgur.com/zTOlO7g)A photo of the FSM diagram can be seen here -> https://imgur.com/a/1F3LM

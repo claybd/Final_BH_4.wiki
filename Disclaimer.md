@@ -1,0 +1,1 @@
+The code in this repository is the intellectual property of both Benjamin Clay, and Feiwing Yu.  It may be used for all purposes except for commercial use.
